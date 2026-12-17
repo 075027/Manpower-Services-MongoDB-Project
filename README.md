@@ -1,2 +1,3 @@
-# Manpower-Services-MongoDB-Project
+MongoDB-Project
 Manpower Services Data Analysis using MongoDB
+ecommerce assignment 2
